@@ -1,0 +1,30 @@
+{
+  "format": 1,
+  "addons": [
+    {
+      "id": "opencv",
+      "name": "OpenCV vision",
+      "version": "5.0.0-1",
+      "kind": "opencv",
+      "minApp": "0.9.0",
+      "license": "Apache-2.0",
+      "homepage": "https://opencv.org",
+      "description": "OpenCV (WebAssembly). Adds template matching: teach the bottom camera a picture of an odd part (connector, LED, part with markings) and it finds position, angle and which way round.",
+      "url": "https://raw.githubusercontent.com/sailorshahi/tarnippnp-addons/main/dist/opencv-5.0.0-1.tarnip-addon",
+      "sha256": "c505de39230884c88f29737644e9286a0934a21b685efca184249ff660d7d203",
+      "size": 3897762
+    },
+    {
+      "id": "packages-common",
+      "name": "Common SMD packages",
+      "version": "1.0.0",
+      "kind": "library",
+      "minApp": "0.9.0",
+      "license": "CC0-1.0",
+      "description": "42 more packages for the library: 1210-2512, tantalum A-D, SOD/SMA/SMB/SMC diodes, SOT-23-6, SC-70, SOT-89, DPAK, SOIC-16, TSSOP, MSOP, QFN, LQFP, crystals, electrolytics.",
+      "url": "https://raw.githubusercontent.com/sailorshahi/tarnippnp-addons/main/dist/packages-common-1.0.0.tarnip-addon",
+      "sha256": "7512a293223660d9f92df3c10f3f997d8adf830b6b8915e736e64c2e6a87ed47",
+      "size": 3486
+    }
+  ]
+}

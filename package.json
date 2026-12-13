@@ -1,0 +1,12 @@
+{
+  "name": "tarnippnp-addons",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Builds the optional add-ons for TarnipPnP and the catalog (index.json)",
+  "scripts": { "build": "node build.mjs" },
+  "devDependencies": {
+    "@techstark/opencv-js": "5.0.0-release.1",
+    "fflate": "^0.8.2"
+  }
+}
